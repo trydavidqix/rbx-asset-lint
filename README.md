@@ -65,7 +65,7 @@ Each rule comes from the Roblox documentation for [models][spec] and [textures][
 | RBX101 too-many-triangles | warning | a mesh has at most 20,000 triangles |
 | RBX102 ngon | warning | faces have 3 or 4 sides |
 | RBX103 multiple-materials | error | an FBX mesh uses one material |
-| RBX104 multiple-uv-sets | error | a mesh has one UV set |
+| [RBX104 multiple-uv-sets](docs/rules/RBX104.md) | error | a mesh has one UV set |
 | RBX105 uv-out-of-range | warning | UVs stay between 0 and 1 |
 | RBX106 open-edges | warning | a mesh is watertight |
 | RBX107 zero-thickness | warning | a mesh is not flat |
